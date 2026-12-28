@@ -1,0 +1,26 @@
+-keep class com.nh.opencode.core.** { *; }
+-keep class androidx.lifecycle.compose.** { *; }
+-keep class androidx.lifecycle.LifecycleOwner { *; }
+-keep class androidx.compose.ui.platform.AndroidCompositionLocals_androidKt { *; }
+-keep class com.goterl.lazysodium.** { *; }
+-keep class com.sun.jna.** { *; }
+-keepclassmembers class * extends com.sun.jna.Structure { *; }
+-keep class org.apache.commons.compress.** { *; }
+-keep class okhttp3.** { *; }
+-dontwarn java.lang.invoke.StringConcatFactory
+-dontwarn java.lang.invoke.**
+-dontwarn com.sun.jna.**
+-dontwarn org.apache.commons.compress.**
+-dontwarn okhttp3.**
+-dontwarn okio.**
+-dontwarn com.google.errorprone.annotations.**
+-dontwarn com.google.j2objc.annotations.**
+-dontwarn javax.annotation.**
+-dontwarn com.google.crypto.tink.**
+-dontwarn org.conscrypt.**
+-dontwarn org.bouncycastle.**
+-dontwarn org.openjsse.**
+-dontwarn com.sun.jna.**
+-dontwarn org.codehaus.mojo.animal_sniffer.**
+-keep class com.google.firebase.** { *; }
+-dontwarn com.google.firebase.**

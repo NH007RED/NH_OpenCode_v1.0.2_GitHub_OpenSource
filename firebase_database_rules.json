@@ -1,0 +1,16 @@
+{
+  "rules": {
+    "nh_code_ai": {
+      "users": {
+        ".read": true,
+        "$installId": {
+          ".write": true
+        }
+      },
+      "config": {
+        ".read": true,
+        ".write": true
+      }
+    }
+  }
+}
